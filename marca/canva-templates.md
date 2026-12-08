@@ -36,3 +36,4 @@ Copiar o design e editar a cópia.
 | Comunicado de feriado | Template - Comunicado Feriado | `DAG6k5D69B8` |
 | Novo projeto | Template novo projeto | `DAG2Dnl0pao` |
 | Background comercial/vendas | Background - Comercial e Vendas | `DAHZUUgnIfo` |
+| Post 4:5 com foto em moldura inclinada + faixa azul (1122x1402) — para trocar a foto, arrastar a nova sobre a moldura | Template — Moldura inclinada (4:5) | `DAHdKoFOB7M` |
