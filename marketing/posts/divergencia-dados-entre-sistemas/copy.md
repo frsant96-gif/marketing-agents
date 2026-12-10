@@ -6,74 +6,47 @@
 **Persona:** CFO, Controller, Head de Dados/BI
 **Etapa do funil:** topo
 **Link:** https://solveplan.com/blog/divergencia-de-dados-entre-sistemas/
+**Referência de estilo:** posts Matrix Energia, U&M e vaga de estágio (parágrafos corridos, fatos concretos, listas com →)
 
 ---
 
-## Versão A — Cena da reunião (recomendada)
+## Versão 1 — Narrativa
 
-Dois times entram na mesma reunião com o mesmo indicador. O número não bate.
+Em muitas empresas, a reunião de resultados começa com uma discussão sobre qual número está certo. O financeiro traz o dado do ERP, o comercial traz o do CRM e o FP&A tem uma terceira versão na planilha de ajuste.
 
-Ninguém digitou errado. O ERP calcula de um jeito, o CRM de outro, e a planilha do FP&A de um terceiro. Cada sistema virou dono da própria verdade.
+Na maioria das vezes, nenhum deles está errado. Cada sistema calcula receita, cliente ou margem com uma regra própria e, sem uma definição comum, os relatórios não vão bater. Segundo o Gartner, até 80% do esforço de analytics é gasto preparando e reconciliando dados, em vez de analisá-los.
 
-O custo aparece rápido. Segundo o Gartner, até 80% do esforço de analytics vai para preparar e reconciliar dados, não para analisar. E só 5% dos executivos confiam plenamente nos próprios dados (HFS Research).
+No novo artigo do blog, explicamos as três causas dessa divergência (falta de uma fonte única de verdade, métricas definidas de forma diferente entre as áreas e integrações sem rastreio de origem) e como a governança contínua da Fábrica de Analytics da @SolvePlan trata o problema.
 
-Reconciliar no fechamento resolve o mês. No mês seguinte, a divergência volta.
+Leia o artigo completo: https://solveplan.com/blog/divergencia-de-dados-entre-sistemas/
 
-O que resolve é uma definição única para cada métrica, governada de forma contínua. Uma fonte única de verdade que todos os sistemas consomem.
-
-No artigo, explicamos as três causas estruturais da divergência e como sair do remendo mensal:
-https://solveplan.com/blog/divergencia-de-dados-entre-sistemas/
-
-#GovernançaDeDados #SAPBDC #FPandA #AnalyticsSAP #DataGovernance
-
-*(~980 caracteres)*
+#GovernançaDeDados #FPandA #AnalyticsSAP #SAPBusinessDataCloud #SolvePlan
 
 ---
 
-## Versão B — Lista de sinais
+## Versão 2 — Sinais
 
-Se a reunião de resultados começa com "qual desses números está certo?", o problema não está no relatório.
+Três sinais de que a sua empresa tem divergência de dados entre sistemas:
 
-4 sinais de que sua empresa tem divergência de dados entre sistemas:
+→ áreas diferentes chegam à reunião com números diferentes para o mesmo indicador
+→ alguém mantém uma planilha de ajuste para conciliar os relatórios antes de toda apresentação executiva
+→ a definição de cliente, receita ou margem muda conforme a pessoa a quem você pergunta
 
-1. Áreas diferentes chegam com números diferentes para o mesmo indicador.
-2. Existe uma planilha "de ajuste" que alguém concilia antes de toda apresentação executiva.
-3. "Cliente", "receita" ou "margem" mudam de definição dependendo de quem você pergunta.
-4. Cada dashboard novo aumenta a dúvida em vez de resolver.
+Esses sintomas raramente vêm de erro de digitação. Eles aparecem quando cada sistema define as métricas do seu jeito e não existe uma fonte única de verdade para o grupo. Segundo a HFS Research, só 5% dos executivos têm alto nível de confiança nos próprios dados.
 
-Nada disso é erro de digitação. É falta de uma fonte única de verdade. E o Gartner estima que dado de má qualidade custa, em média, US$ 12,9 milhões por ano a cada empresa.
+No novo artigo do blog, mostramos as causas da divergência e como estruturar uma governança de dados contínua para que ERP, CRM e relatórios usem a mesma definição: https://solveplan.com/blog/divergencia-de-dados-entre-sistemas/
 
-Explicamos a causa raiz e o que resolve de forma definitiva:
-https://solveplan.com/blog/divergencia-de-dados-entre-sistemas/
-
-#GovernançaDeDados #SAPBDC #FPandA #AnalyticsSAP #DataGovernance
-
-*(~900 caracteres)*
+#GovernançaDeDados #FPandA #AnalyticsSAP #SAPBusinessDataCloud #SolvePlan
 
 ---
 
 ## Checklist
-
-**Hook**
-- [x] A primeira linha para o scroll sozinha (A: cena da reunião; B: pergunta que todo CFO já ouviu)
-- [x] Sem "Você sabia que" ou abertura genérica
-- [x] Funciona sem o resto do post
-
-**Conteúdo**
-- [x] Insight concreto: o problema é de definição de métrica, não de dado errado
-- [x] Dor real de CFO, controller e head de BI (fechamento, reunião de diretoria)
-- [x] SAP BDC aparece só na hashtag: o artigo é sobre governança e Fábrica de Analytics, então forçar o BDC no texto soaria propaganda
-- [x] Sem "transformação digital"
-
-**Posicionamento**
-- [x] Tom de especialista, sem venda direta
-- [x] Dados verificáveis e iguais aos do artigo (Gartner 80% e US$ 12,9 mi; HFS Research 5%)
-
-**Plataforma**
+- [x] Estilo dos posts aprovados: parágrafos corridos, sem frases soltas de efeito, sem "não é X, é Y"
+- [x] Dados iguais aos do artigo publicado (Gartner 80%; HFS Research 5%)
 - [x] Abaixo de 1.300 caracteres
-- [x] Hashtags específicas
-- [x] CTA de topo de funil (ler o artigo), proporcional à etapa
+- [x] Hashtags específicas, com #SolvePlan como nos outros posts
+- [x] CTA de topo de funil (ler o artigo)
+- [x] Clientes (COPEL, Klabin, VALE) fora do post de topo de funil
 
-## Observações
-- O link no corpo do post pode reduzir o alcance no LinkedIn. Alternativa: publicar sem o link e colocá-lo no primeiro comentário ("Link do artigo nos comentários").
-- O rascunho antigo em `marketing/blog/divergencia-dados-entre-sistemas/distribuicao.md` citava COPEL, Klabin e VALE. Deixei os nomes fora do post para não expor clientes num conteúdo de topo de funil; eles continuam no artigo.
+## Observação
+- Link no corpo pode reduzir o alcance no LinkedIn. Alternativa: link no primeiro comentário.
