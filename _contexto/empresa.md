@@ -40,5 +40,5 @@ Uma instalação de cada tag. Não reinserir código manual no Elementor Custom 
 - HubSpot (portal 47910417): só pelo plugin oficial do WordPress
 - GA4 (G-J1B67CWJRL, propriedade 467249212): só pelo Site Kit
 - LinkedIn Insight Tag (7827321): snippet "LinkedIn" do Elementor
-- PostHog + script de conversão: WPCode, "Cabeçalho em todo o site" (dono a confirmar)
+- PostHog (usado pela Fran, servidor EU): WPCode, "Cabeçalho em todo o site". Só carrega após aceite da categoria Analytics no CookieYes
 - Banner de cookies: CookieYes, integrado à WP Consent API. O banner do HubSpot deve ficar só no material.solveplan.com
