@@ -32,5 +32,13 @@ COPEL, Klabin, Aegea, VALE, Alpargatas, ACHE — empresas de grande porte em set
 
 ## Ferramentas conectadas ao workspace
 - HubSpot MCP: conectado via Claude Code — consulta direta ao CRM em tempo real
-- GA4: disponível via export CSV
+- GA4: consulta direta via skill `/ga4-ratos` (SDK, rodar com `uv run`)
 - Google Ads: disponível via export
+
+## Rastreamento do site solveplan.com (atualizado 11/12/2026)
+Uma instalação de cada tag. Não reinserir código manual no Elementor Custom Code (os snippets duplicados ficaram em rascunho):
+- HubSpot (portal 47910417): só pelo plugin oficial do WordPress
+- GA4 (G-J1B67CWJRL, propriedade 467249212): só pelo Site Kit
+- LinkedIn Insight Tag (7827321): snippet "LinkedIn" do Elementor
+- PostHog + script de conversão: WPCode, "Cabeçalho em todo o site" (dono a confirmar)
+- Banner de cookies: CookieYes, integrado à WP Consent API. O banner do HubSpot deve ficar só no material.solveplan.com
